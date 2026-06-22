@@ -1,0 +1,16 @@
+{
+    "name": "camprent/auth-service",
+    "description": "Authentication microservice for CampRent Pro",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "firebase/php-jwt": "^6.0",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Auth\\": "src/",
+            "Shared\\": "../../shared/"
+        }
+    }
+}
